@@ -1,0 +1,10 @@
+{
+  "selection_metric": "rmse_lower_is_better",
+  "tie_breaker": "r2_higher_is_better",
+  "champion_model": "gbr_regressor",
+  "val_rmse": 0.021625242096411305,
+  "val_mae": 0.015442016709607364,
+  "val_r2": 0.6634548469929885,
+  "val_spearman": 0.8051603592713951,
+  "val_pearson": 0.8173660033488127
+}

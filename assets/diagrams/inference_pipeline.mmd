@@ -1,0 +1,5 @@
+flowchart LR
+  A[CV Text + Job Description] --> B[all-MiniLM-L6-v2 Embeddings + TF-IDF/SVD + Skill & Profile Gap]
+  B --> C[14 Pairwise Features + StandardScaler]
+  C --> D[ONNX Runtime CPU: resume_job_matcher.onnx]
+  D --> E[Similarity Score + Matched Skills + Missing Keywords]

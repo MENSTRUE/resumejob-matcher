@@ -1,0 +1,15 @@
+{
+  "split_strategy": "GroupShuffleSplit by candidate_id",
+  "unique_candidates": {
+    "train": 5683,
+    "val": 1218,
+    "test": 1218
+  },
+  "pair_counts": {
+    "train": 16682,
+    "val": 3735,
+    "test": 3583
+  },
+  "cross_split_candidate_overlap": 0,
+  "verified_disjoint": true
+}

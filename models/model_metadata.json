@@ -1,0 +1,37 @@
+{
+  "project": "Day 68 - ResumeJob Matcher v2",
+  "champion_model": "gbr_regressor",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "feature_names": [
+    "sbert_cosine",
+    "title_sbert_cosine",
+    "tfidf_cosine",
+    "svd_cosine",
+    "skill_coverage",
+    "skill_jaccard",
+    "matched_skills_log",
+    "missing_skills_log",
+    "category_match",
+    "exp_gap",
+    "exp_ratio",
+    "edu_overlap",
+    "word_jaccard",
+    "length_ratio"
+  ],
+  "onnx_validation": {
+    "onnx_file": "resume_job_matcher.onnx",
+    "ir_version": 10,
+    "opset": 17,
+    "input_name": "pair_features",
+    "max_abs_diff": 5.960464477539063e-08,
+    "passed": true,
+    "median_ms_cpu": 0.0129
+  },
+  "test_metrics": {
+    "rmse": 0.020288060295759754,
+    "mae": 0.014749420529541356,
+    "r2": 0.6923686093638499,
+    "spearman": 0.8105529971563993,
+    "pearson": 0.8343963035972307
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "champion_model": "gbr_regressor",
+  "n_test_pairs": 3583,
+  "n_test_candidates": 1218,
+  "test_metrics": {
+    "rmse": 0.020288060295759754,
+    "mae": 0.014749420529541356,
+    "r2": 0.6923686093638499,
+    "spearman": 0.8105529971563993,
+    "pearson": 0.8343963035972307
+  },
+  "rmse_ci95": [
+    0.019419,
+    0.021106
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "data_dir": "/kaggle/input/datasets/loliwibu/day-68-dataset/day68_resumejob_matcher",
+  "files": [
+    {
+      "file": "cv.csv",
+      "size_bytes": 194020617,
+      "columns": [
+        "candidate_id",
+        "source_row",
+        "target_position",
+        "resume_text",
+        "clean_skills",
+        "clean_skills_json",
+        "education_text",
+        "experience_text",
+        "years_experience",
+        "inferred_category",
+        "embedding"
+      ]
+    },
+    {
+      "file": "job.csv",
+      "size_bytes": 32930476,
+      "columns": [
+        "job_id",
+        "job_title",
+        "category",
+        "job_description",
+        "job_text",
+        "clean_skills",
+        "clean_skills_json",
+        "education_text",
+        "years_required",
+        "embedding"
+      ]
+    },
+    {
+      "file": "matches.csv",
+      "size_bytes": 19704065,
+      "columns": [
+        "candidate_id",
+        "job_id",
+        "final_score",
+        "raw_score",
+        "label_strength",
+        "semantic_score",
+        "skill_score",
+        "position_score",
+        "category_score",
+        "experience_score",
+        "education_score",
+        "candidate_rank",
+        "candidate_rank_pct"
+      ]
+    },
+    {
+      "file": "resume_score_details.jsonl",
+      "size_bytes": 11515650,
+      "keys": [
+        "output",
+        "input",
+        "details",
+        "_source_file"
+      ]
+    }
+  ]
+}

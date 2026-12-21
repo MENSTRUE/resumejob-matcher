@@ -1,0 +1,21 @@
+{
+  "project": "Day 68 - ResumeJob Matcher v2",
+  "task": "regression_similarity_scoring",
+  "seed": 42,
+  "smoke_test": false,
+  "device": "cuda",
+  "python_version": "3.13.16",
+  "torch_version": "2.11.0+cu130",
+  "data_dir": "/kaggle/input/datasets/loliwibu/day-68-dataset/day68_resumejob_matcher",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "upstream_sources": {
+    "job_resume_matching": "https://huggingface.co/datasets/nonameee12233/job-resume-matching",
+    "resume_score_details": "https://huggingface.co/datasets/ThanuraRukshan/resume-score-details"
+  },
+  "max_pairs": 24000,
+  "tfidf_max_features": 15000,
+  "svd_components": 128,
+  "mlp_epochs": 30,
+  "mlp_batch_size": 128,
+  "mlp_lr": 0.002
+}

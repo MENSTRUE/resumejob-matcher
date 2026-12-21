@@ -1,0 +1,9 @@
+{
+  "total_pairs_used": 24000,
+  "unique_candidates": 8119,
+  "unique_jobs": 1078,
+  "target_column": "final_score",
+  "score_min": 0.4301,
+  "score_max": 0.755,
+  "score_mean": 0.5856
+}

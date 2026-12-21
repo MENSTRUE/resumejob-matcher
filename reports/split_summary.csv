@@ -1,0 +1,4 @@
+split,n_pairs,n_candidates,mean_score,std_score
+train,16682,5683,0.5858,0.0355
+val,3735,1218,0.5849,0.0373
+test,3583,1218,0.5854,0.0366
