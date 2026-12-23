@@ -1,8 +1,9 @@
 # Experiments & Champion Selection
 
 ## Experiment Configuration
-* `SEED = 42`, Kaggle GPU (`Python 3.13.16`, `PyTorch 2.11.0+cu130`).
-* Encoding 8,119 CVs, 1,078 Jobs, and 692 Titles with `all-MiniLM-L6-v2` completed in `29.7s`.
+* **Seed:** `42` (`random`, `numpy`, `torch`, `PYTHONHASHSEED`).
+* **Kaggle Environment:** Python `3.13.16`, PyTorch `2.11.0+cu130` (CUDA GPU for SBERT encoding and MLP training).
+* **SBERT Encoding Time:** 8,119 CVs, 1,078 Jobs, and 692 Titles encoded in `29.7s`.
 
 ## Validation Comparison (`n = 3,735` pairs, `1,218` candidates)
 | Model | Trainable | RMSE ↓ | MAE ↓ | R² ↑ | Spearman ↑ | Pearson ↑ |
@@ -13,4 +14,4 @@
 | `baseline_mean` | No | 0.037287 | 0.028371 | -0.000549 | 0.000000 | 0.000000 |
 
 ## Champion Selection Logic
-`gbr_regressor` was locked strictly on lowest Validation RMSE (`0.021625`), outperforming `pytorch_mlp` (`0.025000`) and `ridge_regressor` (`0.027959`) by better capturing non-linear interactions across the 14 semantic and profile features.
+Selection was locked strictly on **lowest Validation RMSE** (tie-breaker: highest R²) among trainable models. `gbr_regressor` outperformed `pytorch_mlp` (`-0.0034` RMSE, `+0.1132` R²) and `ridge_regressor` (`-0.0063` RMSE, `+0.2260` R²) by capturing non-linear interactions across the 14 semantic and profile features more stably.

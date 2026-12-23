@@ -1,11 +1,11 @@
 # Documentation Index (Bilingual)
 
-Dokumentasi teknis proyek **ResumeJob Matcher Studio v2 (Day 68/100)** tersedia secara setara dalam dua bahasa:
+Dokumentasi teknis proyek **ResumeJob Matcher Studio v2 (Day 68/100)** tersedia secara setara dalam Bahasa Indonesia dan Bahasa Inggris. Hierarki *source of truth*: `reports/` & `models/` -> kode sumber aktual -> `README.md` root -> `docs/id/` & `docs/en/`.
 
 | Topik | 🇮🇩 Bahasa Indonesia (`docs/id/`) | 🇬🇧 English (`docs/en/`) |
 | :--- | :--- | :--- |
 | Ikhtisar Dokumentasi | [README.md](id/README.md) | [README.md](en/README.md) |
-| Provenance & Audit Dataset | [dataset_provenance.md](id/dataset_provenance.md) | [dataset_provenance.md](en/dataset_provenance.md) |
+| Dataset Card & Provenance | [dataset_provenance.md](id/dataset_provenance.md) | [dataset_provenance.md](en/dataset_provenance.md) |
 | Metodologi & Pipeline | [methodology.md](id/methodology.md) | [methodology.md](en/methodology.md) |
 | Eksperimen & Baseline | [experiments.md](id/experiments.md) | [experiments.md](en/experiments.md) |
 | Model Card | [model_card.md](id/model_card.md) | [model_card.md](en/model_card.md) |

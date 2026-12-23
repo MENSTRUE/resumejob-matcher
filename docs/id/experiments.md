@@ -1,8 +1,9 @@
 # Eksperimen & Seleksi Champion
 
 ## Konfigurasi Eksperimen
-* `SEED = 42`, Kaggle GPU (`Python 3.13.16`, `PyTorch 2.11.0+cu130`).
-* Encoding `all-MiniLM-L6-v2` pada 8.119 CV, 1.078 Job, dan 692 Title selesai dalam `29.7 detik`.
+* **Seed:** `42` (`random`, `numpy`, `torch`, `PYTHONHASHSEED`).
+* **Environment Kaggle:** Python `3.13.16`, PyTorch `2.11.0+cu130` (CUDA GPU untuk encoding SBERT & training MLP).
+* **Waktu Encoding SBERT:** 8.119 CV, 1.078 Job, dan 692 Title di-encode dalam `29.7 detik`.
 
 ## Perbandingan Validasi (`n = 3.735` pasangan, `1.218` kandidat)
 | Model | Trainable | RMSE ↓ | MAE ↓ | R² ↑ | Spearman ↑ | Pearson ↑ |
@@ -13,4 +14,4 @@
 | `baseline_mean` | Tidak | 0.037287 | 0.028371 | -0.000549 | 0.000000 | 0.000000 |
 
 ## Logika Seleksi Champion
-`gbr_regressor` dipilih murni pada Validation RMSE terendah (`0.021625`), mengungguli `pytorch_mlp` (`0.025000`) dan `ridge_regressor` (`0.027959`) karena mampu menangkap interaksi non-linear antar-fitur tabular/semantik berukuran 14 dimensi secara lebih stabil.
+Seleksi dilakukan murni pada split `val` menggunakan metrik utama **Validation RMSE terendah** (*tie-breaker*: R² tertinggi), hanya dari model *trainable*. `gbr_regressor` unggul signifikan atas `pytorch_mlp` (`-0.0034` RMSE, `+0.1132` R²) dan `ridge_regressor` (`-0.0063` RMSE, `+0.2260` R²) karena pohon keputusan bertingkat menangkap interaksi non-linear antar-14 fitur tabular/semantik lebih stabil.
